@@ -1,4 +1,6 @@
-```lisp
+Including these in your `init.el` will copy (truncated) versions of the commands send to the inferior ipython process into the ipython buffer. Sometimes this makes it easier to follow what's going on if you're aiming for something like reproducible analysis.
+
+```elisp
 
 (defun python-shell-send-region-with-show-input (start end &optional send-main msg)
   ;; version of python-shell-send-region that inserted cell input
